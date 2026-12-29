@@ -49,7 +49,9 @@ footer{margin-top:44px;padding-top:12px;border-top:1px solid rgba(255,255,255,.4
 </main>
 <script>
 const film = document.getElementById('film'), items = [...document.querySelectorAll('li')], at = items.map(l => +l.firstChild.dataset.at);
-function go(t) { const set = () => { film.currentTime = t; film.play().catch(() => {}); }; if (film.readyState > 0) set(); else { film.addEventListener('loadedmetadata', set, { once: true }); film.play().catch(() => {}); } film.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+// Safari holds on to a jump that is asked for before the first picture was ever shown, so the film begins first and jumps then.
+let begun = false; film.addEventListener('playing', () => { begun = true; });
+function go(t) { film.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); if (begun) { film.currentTime = t; } else { film.addEventListener('playing', () => { film.currentTime = t; }, { once: true }); } film.play().catch(() => {}); }
 items.forEach((l, i) => l.firstChild.addEventListener('click', () => go(at[i])));
 film.addEventListener('timeupdate', () => { let k = 0; at.forEach((t, i) => { if (film.currentTime >= t - .05) k = i; }); items.forEach((l, i) => i === k && film.currentTime > 0 ? l.setAttribute('aria-current', 'true') : l.removeAttribute('aria-current')); });
 </script>
