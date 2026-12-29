@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guide, Tanner International Tax</title>
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#a8430b">
+<meta property="og:type" content="video.other">
+<meta property="og:title" content="Guide, Tanner International Tax">
+<meta property="og:description" content="A tour of the software in 5 minutes and 38 seconds, with sound.">
+<meta property="og:url" content="https://iejw-3aeji84zq18hbi91.github.io/software-guide/">
+<meta property="og:image" content="https://iejw-3aeji84zq18hbi91.github.io/software-guide/cover.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:#a8430b}
+body{margin:0;color:#fff;background:#a8430b url(paper.jpg) center top/720px;font:400 17px/1.45 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:1360px;margin:0 auto;padding:clamp(26px,4.4vw,60px) max(20px,env(safe-area-inset-right)) 56px max(20px,env(safe-area-inset-left))}
+h1{margin:0 0 clamp(18px,2.4vw,32px);font-weight:500;font-size:clamp(34px,4.6vw,62px);line-height:1.04;letter-spacing:-.028em;text-wrap:balance}
+h1 span{display:block;color:#f3cdb0}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:4px;box-shadow:0 2px 3px rgba(60,18,0,.28),0 22px 50px rgba(60,18,0,.42)}
+ol{list-style:none;margin:clamp(28px,3.4vw,46px) 0 0;padding:0;columns:3 300px;column-gap:44px}
+li{break-inside:avoid;border-top:1px solid rgba(255,255,255,.42)}
+button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:2em 1fr auto;align-items:baseline;width:100%;min-height:48px;padding:12px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.n,.c{color:#f6d6bd;font-variant-numeric:tabular-nums}
+.t{font-weight:500}
+button:hover .t,li[aria-current] .t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+footer{margin-top:44px;padding-top:12px;border-top:1px solid rgba(255,255,255,.42);color:#f6d6bd}
+@media (max-width:700px){main{padding-left:0;padding-right:0}h1,ol,footer{margin-left:20px;margin-right:20px}video{border-radius:0}}
+</style>
+</head>
+<body>
+<main>
+<h1><span>Guide</span>Tanner International Tax</h1>
+<video id="film" controls playsinline preload="metadata" poster="cover.jpg" width="1920" height="1080">
+<source src="guide-large.mp4" type="video/mp4" media="(min-width: 1200px)">
+<source src="guide.mp4" type="video/mp4">
+<track kind="captions" src="captions.vtt" srclang="en" label="English">
+</video>
+<ol aria-label="Chapters"><li><button type="button" data-at="0.00"><span class="n">1</span><span class="t">Welcome</span><span class="c">0:00</span></button></li><li><button type="button" data-at="33.68"><span class="n">2</span><span class="t">Your start page</span><span class="c">0:33</span></button></li><li><button type="button" data-at="58.76"><span class="n">3</span><span class="t">The workbook</span><span class="c">0:58</span></button></li><li><button type="button" data-at="86.66"><span class="n">4</span><span class="t">The second reader</span><span class="c">1:26</span></button></li><li><button type="button" data-at="108.68"><span class="n">5</span><span class="t">The structure chart</span><span class="c">1:48</span></button></li><li><button type="button" data-at="138.26"><span class="n">6</span><span class="t">Compare options</span><span class="c">2:18</span></button></li><li><button type="button" data-at="170.48"><span class="n">7</span><span class="t">The client deck</span><span class="c">2:50</span></button></li><li><button type="button" data-at="188.48"><span class="n">8</span><span class="t">From trial balance to tax form</span><span class="c">3:08</span></button></li><li><button type="button" data-at="206.48"><span class="n">9</span><span class="t">A dividend going abroad</span><span class="c">3:26</span></button></li><li><button type="button" data-at="233.00"><span class="n">10</span><span class="t">Filings, follow-up and papers</span><span class="c">3:53</span></button></li><li><button type="button" data-at="252.86"><span class="n">11</span><span class="t">Ask me anything</span><span class="c">4:12</span></button></li><li><button type="button" data-at="278.60"><span class="n">12</span><span class="t">Review and sign</span><span class="c">4:38</span></button></li><li><button type="button" data-at="305.72"><span class="n">13</span><span class="t">For the experts</span><span class="c">5:05</span></button></li></ol>
+<footer>Made by Autogenics</footer>
+</main>
+<script>
+const film = document.getElementById('film'), items = [...document.querySelectorAll('li')], at = items.map(l => +l.firstChild.dataset.at);
+function go(t) { const set = () => { film.currentTime = t; film.play().catch(() => {}); }; if (film.readyState > 0) set(); else { film.addEventListener('loadedmetadata', set, { once: true }); film.play().catch(() => {}); } film.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+items.forEach((l, i) => l.firstChild.addEventListener('click', () => go(at[i])));
+film.addEventListener('timeupdate', () => { let k = 0; at.forEach((t, i) => { if (film.currentTime >= t - .05) k = i; }); items.forEach((l, i) => i === k && film.currentTime > 0 ? l.setAttribute('aria-current', 'true') : l.removeAttribute('aria-current')); });
+</script>
+</body>
+</html>
